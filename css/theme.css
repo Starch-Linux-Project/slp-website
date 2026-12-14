@@ -1,0 +1,25 @@
+/* Meridian identity, independent of page layout.
+ * Source: Starch-Linux-Project/starch-linux at bedc4b746ddd1463b814239618e9012ae3f05e35
+ * themes/meridian/meridian-dark.ron (the distribution's default dark theme).
+ * Colors below are exact source values; hover/glow colors mix its accent with white/transparent.
+ */
+:root {
+  color-scheme:dark;
+  --paper:#28351e; /* bg_color */
+  --dark:#1a200f; /* primary_container_bg */
+  --surface:#2e2e2e; /* neutral_3 */
+  --ink:#ffffff; /* text_tint */
+  --light:var(--ink);
+  --muted:#bebebe; /* neutral_8 */
+  --line:#636363; /* neutral_5 */
+  --control-border:#808080; /* neutral_6 */
+  --accent:#92cf9c; /* accent / accent_green */
+  --accent-hover:color-mix(in srgb, var(--accent), var(--ink) 20%);
+  --accent-glow:color-mix(in srgb, var(--accent) 45%, transparent);
+  --heading-shadow:0 0 24px color-mix(in srgb, var(--accent) 28%, transparent),
+    0 0 60px color-mix(in srgb, var(--accent) 24%, transparent),
+    0 0 100px color-mix(in srgb, var(--accent) 16%, transparent);
+  --font:"Noto Sans Mono", "DejaVu Sans Mono", "Liberation Mono", Consolas, monospace;
+}
+
+::selection { background:var(--accent); color:var(--dark); }

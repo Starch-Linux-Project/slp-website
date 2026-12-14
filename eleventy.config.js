@@ -4,8 +4,8 @@ export default function (config) {
   }).format(new Date(`${value}T00:00:00Z`)));
   // Only explicitly public assets are copied. Content and development files stay private.
   for (const path of [
-    'index.html', '404.html', 'download', 'community', 'extras', 'projects', 'css', 'js',
-    'about-seth', 'LUU-license', '_headers', '_redirects', 'starch-license.txt',
+    'index.html', '404.html', 'download', 'community', 'extras', 'projects', 'css', 'fonts', 'js',
+    'about-seth', 'LUU-license', '_headers', '_redirects', 'starch-license.txt', 'starch-lite-branding.txt',
     'starch-logo-license', 'starchlinux_v2.png', 'starch-fastfetch.png',
     'starch-desktop-evergreen.png', 'linux-update-utility.png',
     'starch-desktop.png', 'starch-cosmic.png', 'starch-kde.png', 'starch-lite.png', 'luu-screenshot.png',

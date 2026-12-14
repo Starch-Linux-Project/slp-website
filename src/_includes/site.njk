@@ -4,10 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ (description or article.description or wiki.home.description) | escape }}">
-  <meta name="theme-color" content="#05070b">
+  <meta name="theme-color" content="#28351e">
   <title>{{ (title or article.title or wiki.home.title) | escape }} — Starch Linux Project</title>
   <link rel="canonical" href="https://starchlinuxproject.org{{ page.url }}">
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="preload" href="/fonts/noto-sans-mono/noto-sans-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/main.css?v=meridian">
   <link rel="stylesheet" href="/css/wiki.css">
   <script src="/js/main.js" defer></script>
 </head>

@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Starch Linux Project home. Find the Starch Linux distribution, related software, downloads, and community information.">
-  <meta name="theme-color" content="#05070b">
+  <meta name="description" content="Starch Linux Project home. Find the Starch Linux and Starch Lite distributions, related software, downloads, and community information.">
+  <meta name="theme-color" content="#28351e">
   <title>Starch Linux Project — Home</title>
-  <link rel="stylesheet" href="/css/main.css?v=compact-screenshots-2">
+  <link rel="preload" href="/fonts/noto-sans-mono/noto-sans-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/main.css?v=meridian">
   <script src="/js/main.js" defer></script>
 </head>
 <body>
@@ -22,7 +25,7 @@
   <section class="home-intro" aria-labelledby="home-title">
     <div class="home-intro-copy">
     <h1 id="home-title">The home of the<br><span>Starch Linux Project.</span></h1>
-    <p class="lead">Find Starch Linux, Linux Update Utility, and the community around them in one place.</p>
+    <p class="lead">Find Starch Linux, Starch Lite, Linux Update Utility, and the community around them in one place.</p>
     <p>The Starch Linux Project is developed in spare time by only a couple people. We aren't professional developers and no one told us we need to be.</p>
     </div>
     <div class="project-orbit" aria-label="Project logos and screenshots">
@@ -39,6 +42,11 @@
     </div>
   </section>
 
+  <aside class="release-notice" aria-labelledby="release-notice-title">
+    <h2 id="release-notice-title">December 20 release</h2>
+    <p>The current Starch Linux ISO includes both Starch Linux and Starch Lite. Starting with the December 20 release, each distribution will ship its own ISO, and the KDE Plasma installation option will be removed.</p>
+  </aside>
+
   <section class="discord-bottom home-discord" aria-labelledby="home-discord-title">
     <div>
       <h2 id="home-discord-title">Find the community on <span>Discord</span></h2>
@@ -53,7 +61,21 @@
         <img class="project-logo distro-logo" src="/starch-fastfetch.png" alt="" width="561" height="346">
         <h2 id="starch-title">Starch Linux</h2>
       </div>
-      <p>A simple, well equipped, versatile and pre-configured Arch installation for nerds, developers, content creators and Linux newbies alike.</p>
+      <details class="edition-description">
+        <summary>About Starch Linux</summary>
+        <h3>Convenience without compromise.</h3>
+        <p>Starch Linux is an Arch-based Linux distribution designed to provide a complete, modern desktop experience without sacrificing the freedom that makes Arch great.</p>
+        <p>Featuring the COSMIC desktop environment, graphical software management, integrated system utilities, and thoughtfully selected defaults, Starch Linux takes care of much of the initial configuration so you can get straight to using your computer.</p>
+        <p>Underneath it all, you're still running an Arch-based system. You have access to the extensive Arch Linux software ecosystem, and you're free to modify your system however you see fit.</p>
+        <p>Starch Linux is designed for newcomers and experienced Linux users alike. You shouldn't have to sacrifice convenience to maintain control over your computer.</p>
+        <p><strong>System requirements:</strong></p>
+        <ul>
+          <li>Processor: 64-bit x86 (x86-64)</li>
+          <li>Memory: 2 GB recommended</li>
+          <li>Installed footprint: Approximately 10 GB</li>
+        </ul>
+        <p>Additional storage is recommended for applications, updates, and personal files.</p>
+      </details>
       <p class="fine-print">Starch Linux software and artwork may be copied, modified, and redistributed under their respective licenses. Modified distributions must follow the <a href="/extras/#starch-name-policy-title">Starch Linux name policy</a>.</p>
       <a class="github-button" href="https://github.com/Starch-Linux-Project/starch-linux" aria-label="Starch Linux on GitHub"><span class="link-service"><svg class="service-logo" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297a12 12 0 0 0-3.793 23.385c.6.111.82-.261.82-.577v-2.234c-3.338.726-4.043-1.416-4.043-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.304-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.52 11.52 0 0 1 6.006 0c2.291-1.552 3.297-1.23 3.297-1.23.654 1.652.243 2.873.119 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.216.694.825.576A12.001 12.001 0 0 0 12 .297Z"/></svg>GitHub</span><span aria-hidden="true">→</span></a>
     </div>
@@ -70,6 +92,34 @@
         </a>
         <figcaption>COSMIC · View full size</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="section project-feature" id="starch-lite" aria-labelledby="lite-title">
+    <div class="project-copy">
+      <div class="project-identity">
+        <img class="project-logo distro-logo" src="/starch-fastfetch.png" alt="" width="561" height="346">
+        <h2 id="lite-title">Starch Lite</h2>
+      </div>
+      <details class="edition-description">
+        <summary>About Starch Lite</summary>
+        <h3>Less overhead. More control.</h3>
+        <p>Starch Lite is an Artix-based Linux distribution built around simplicity, minimalism, and a hands-on approach to computing.</p>
+        <p>Featuring the lightweight Xfce desktop environment and OpenRC init system, Starch Lite provides a functional desktop without an abundance of preinstalled software or unnecessary background services.</p>
+        <p>Unlike Starch Linux, Starch Lite takes a more terminal-oriented approach to system administration. You're encouraged to interact with the underlying operating system, configure it to your liking, and learn a little about how Linux works along the way.</p>
+        <p>Starch Lite is great for breathing life into old hardware and having granular control over your Linux.</p>
+        <p><strong>System requirements:</strong></p>
+        <ul>
+          <li>Processor: 64-bit x86 (x86-64)</li>
+          <li>Memory: 1 GB recommended</li>
+          <li>Installed footprint: Approximately 10 GB</li>
+        </ul>
+        <p>Additional storage is recommended for applications, updates, and personal files.</p>
+      </details>
+      <p class="fine-print">For permitted uses of the distribution name and logo, see the <a href="/extras/#starch-lite-name-policy-title">Starch Lite name and branding policy</a>.</p>
+      <a class="github-button" href="https://github.com/Starch-Linux-Project/starch-lite" aria-label="Starch Lite on GitHub"><span class="link-service"><svg class="service-logo" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297a12 12 0 0 0-3.793 23.385c.6.111.82-.261.82-.577v-2.234c-3.338.726-4.043-1.416-4.043-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.304-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.52 11.52 0 0 1 6.006 0c2.291-1.552 3.297-1.23 3.297-1.23.654 1.652.243 2.873.119 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.216.694.825.576A12.001 12.001 0 0 0 12 .297Z"/></svg>GitHub</span><span aria-hidden="true">→</span></a>
+    </div>
+    <div class="project-gallery">
       <figure class="project-screenshot">
         <a href="/starch-lite.png" aria-label="View the full-size Starch Lite Xfce screenshot">
           <img src="/starch-lite.png" alt="Starch Lite Xfce desktop with a terminal showing system information over an evergreen wallpaper." width="160" height="90" loading="lazy" decoding="async">

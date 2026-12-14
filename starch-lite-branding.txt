@@ -1,0 +1,28 @@
+Starch Lite Name and Branding Policy
+
+Starch Lite is an independent Linux distribution developed and maintained by the Starch Linux Project.
+
+The Starch Lite name, logo, and associated project branding are reserved for identifying official Starch Lite releases, services, and materials.
+
+Permitted use
+
+You are welcome to use the Starch Lite name and branding when:
+
+- Referring to or discussing Starch Lite.
+- Creating reviews, tutorials, documentation, or other educational content.
+- Redistributing unmodified official releases.
+- Promoting Starch Lite without falsely implying official affiliation or endorsement.
+
+Modified distributions and derivatives
+
+You are free to modify and redistribute Starch Lite in accordance with the applicable software licenses.
+
+Modified distributions and derivative projects must adopt their own name and branding unless explicit permission has been granted by the Starch Linux Project. References acknowledging Starch Lite as the original distribution are permitted.
+
+Licensing
+
+This policy applies to the Starch Lite name and associated branding. It does not alter, supersede, or restrict the rights granted under the applicable open-source software licenses.
+
+Third-party software and assets remain subject to their respective licenses.
+
+For permission or clarification regarding the use of Starch Lite branding, please contact the Starch Linux Project.
