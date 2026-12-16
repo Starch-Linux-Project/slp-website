@@ -6,7 +6,7 @@ export default function (config) {
   for (const path of [
     'index.html', '404.html', 'download', 'community', 'extras', 'projects', 'css', 'fonts', 'js',
     'about-seth', 'LUU-license', '_headers', '_redirects', 'starch-license.txt', 'starch-lite-branding.txt',
-    'starch-logo-license', 'starchlinux_v2.png', 'starch-fastfetch.png',
+    'starch-logo-license', 'starchlinux_v2.png', 'starch-linux-logo.png', 'starch-lite-logo.png',
     'starch-desktop-evergreen.png', 'linux-update-utility.png',
     'starch-desktop.png', 'starch-cosmic.png', 'starch-kde.png', 'starch-lite.png', 'luu-screenshot.png',
     'luu-icon.svg', 'discord-symbol.svg', 'Coyol-round.PNG',

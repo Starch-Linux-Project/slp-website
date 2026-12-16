@@ -212,10 +212,39 @@ p { margin-bottom:22px; }
 .extra-screenshot .project-screenshot { margin-top:12px; }
 .download-project-heading .project-identity h2 { margin-bottom:0; }
 
-/* The distro uses Fastfetch artwork; the project keeps its Starch logo. */
-.project-logo.distro-logo { width:104px; height:auto; }
+/* Selectable logo lettering keeps its spacing without image backgrounds. */
+.distro-ascii {
+ display:block;
+ flex-shrink:0;
+ width:max-content;
+ margin:0;
+ padding:0;
+ border:0;
+ background:transparent;
+ color:#47b5c2;
+ font-family:"Noto Sans Mono", monospace;
+ font-size:7px;
+ font-weight:400;
+ font-style:normal;
+ line-height:1;
+ letter-spacing:0;
+ white-space:pre;
+ overflow-wrap:normal;
+ word-break:normal;
+ user-select:text;
+}
+/* The Linux source uses 12 × 14 pixel cells, wider than normal text cells.
+   Reserve the stretched width so the adjacent heading stays clear. */
+.distro-ascii-linux { width:44.285714ch; }
+.distro-ascii-linux > span {
+ display:block;
+ width:31ch;
+ transform:scaleX(1.428571);
+ transform-origin:top left;
+}
+.distro-ascii-lite { line-height:1.35; }
 @media (max-width:700px) {
- .project-logo.distro-logo { width:80px; }
+ .distro-ascii { font-size:5px; }
 }
 
 /* License text stays separate from descriptions until documents are supplied. */
