@@ -6,9 +6,8 @@ export default function (config) {
   for (const path of [
     'index.html', '404.html', 'download', 'community', 'extras', 'projects', 'css', 'fonts', 'js',
     'about-seth', 'LUU-license', '_headers', '_redirects', 'starch-license.txt', 'starch-lite-branding.txt',
-    'starch-logo-license', 'starchlinux_v2.png', 'starch-linux-logo.png', 'starch-lite-logo.png',
-    'starch-desktop-evergreen.png', 'linux-update-utility.png',
-    'starch-desktop.png', 'starch-cosmic.png', 'starch-kde.png', 'starch-lite.png', 'luu-screenshot.png',
+    'starch-logo-license', 'starchlinux_v2.png', 'luu-screenshot.png',
+    'starch-linux-1.4-desktop.png', 'starch-lite-1.2-desktop.png',
     'luu-icon.svg', 'discord-symbol.svg', 'Coyol-round.PNG',
   ]) config.addPassthroughCopy(path);
   config.addPassthroughCopy({ 'public/wiki/images': 'wiki/images' });
